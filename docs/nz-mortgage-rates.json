@@ -1,49 +1,49 @@
 {
  "format_version": 6,
  "source": "Reserve Bank of New Zealand",
- "generated": "2026-11-06T03:07:37Z",
+ "generated": "2026-12-12T07:19:43Z",
  "units": "percent per annum, end-of-month average",
  "summary": {
-  "latest_month": "2026-10",
+  "latest_month": "2026-11",
   "standard": {
    "floating": {
-    "average": 6.793,
+    "average": 6.7916,
     "high": 10.72,
     "low": 4.47,
     "range": 6.25
    },
    "6m": {
-    "average": 6.1244,
+    "average": 6.1213,
     "high": 9.93,
     "low": 3.74,
     "range": 6.19
    },
    "1y": {
-    "average": 5.9963,
+    "average": 5.9943,
     "high": 9.9,
     "low": 3.17,
     "range": 6.73
    },
    "2y": {
-    "average": 6.1547,
+    "average": 6.1535,
     "high": 9.63,
     "low": 3.46,
     "range": 6.17
    },
    "3y": {
-    "average": 6.2943,
+    "average": 6.2929,
     "high": 9.61,
     "low": 3.33,
     "range": 6.28
    },
    "4y": {
-    "average": 6.5137,
+    "average": 6.5121,
     "high": 9.56,
     "low": 3.69,
     "range": 5.87
    },
    "5y": {
-    "average": 6.6597,
+    "average": 6.6579,
     "high": 9.5,
     "low": 3.77,
     "range": 5.73
@@ -51,66 +51,66 @@
   },
   "special": {
    "6m": {
-    "average": 5.0318,
+    "average": 5.0292,
     "high": 7.38,
     "low": 3.09,
     "range": 4.29
    },
    "1y": {
-    "average": 4.6042,
+    "average": 4.6066,
     "high": 7.3,
     "low": 2.21,
     "range": 5.09
    },
    "2y": {
-    "average": 4.7184,
+    "average": 4.7228,
     "high": 7.01,
     "low": 2.56,
     "range": 4.45
    },
    "3y": {
-    "average": 4.9086,
+    "average": 4.9131,
     "high": 6.79,
     "low": 2.73,
     "range": 4.06
    },
    "4y": {
-    "average": 5.161,
+    "average": 5.1646,
     "high": 6.7,
     "low": 2.96,
     "range": 3.74
    },
    "5y": {
-    "average": 5.2464,
+    "average": 5.2503,
     "high": 6.75,
     "low": 3.01,
     "range": 3.74
    }
   },
   "standard_10yr_plus_average": {
-   "floating": 6.3106,
-   "6m": 5.6487,
-   "1y": 5.4697,
-   "2y": 5.652,
-   "3y": 5.7764,
-   "4y": 6.0156,
-   "5y": 6.1835
+   "floating": 6.3114,
+   "6m": 5.6471,
+   "1y": 5.47,
+   "2y": 5.6533,
+   "3y": 5.7775,
+   "4y": 6.0162,
+   "5y": 6.1839
   },
   "cheapest_term_share": {
    "floating": 0.3,
-   "6m": 20.71,
-   "1y": 60.76,
-   "2y": 3.15,
-   "3y": 4.76,
+   "6m": 21.11,
+   "1y": 60.45,
+   "2y": 3.13,
+   "3y": 4.74,
    "4y": 1.23,
-   "5y": 9.1
+   "5y": 9.05
   }
  },
  "series": {
   "B20": {
    "name": "New residential mortgage standard interest rates",
    "source_page": "https://www.rbnz.govt.nz/statistics/series/exchange-and-interest-rates/new-residential-mortgage-standard-interest-rates",
-   "latest_month": "2026-10",
+   "latest_month": "2026-11",
    "terms": [
     {
      "key": "floating",
@@ -2761,13 +2761,23 @@
      "3y": 5.95,
      "4y": 6.12,
      "5y": 6.24
+    },
+    {
+     "month": "2026-11",
+     "floating": 6.43,
+     "6m": 5.32,
+     "1y": 5.48,
+     "2y": 5.84,
+     "3y": 5.92,
+     "4y": 6.08,
+     "5y": 6.19
     }
    ]
   },
   "B21": {
    "name": "New residential mortgage special interest rates",
    "source_page": "https://www.rbnz.govt.nz/statistics/series/exchange-and-interest-rates/new-residential-mortgage-special-interest-rates",
-   "latest_month": "2026-10",
+   "latest_month": "2026-11",
    "terms": [
     {
      "key": "6m",
@@ -3856,6 +3866,15 @@
      "3y": 5.48,
      "4y": 5.62,
      "5y": 5.74
+    },
+    {
+     "month": "2026-11",
+     "6m": 4.73,
+     "1y": 4.88,
+     "2y": 5.24,
+     "3y": 5.44,
+     "4y": 5.59,
+     "5y": 5.7
     }
    ]
   }
