@@ -1,7 +1,7 @@
 {
   "version": 1,
   "asOf": "2026-12-17",
-  "_howToEdit": "Edit on github.com: change a value, update asOf to today's date (YYYY-MM-DD), Commit changes. Apps pick it up the next time each calculator is opened. Keep the quotes, commas and brackets exactly as they are.",
+  "_howToEdit": "Edit on github.com: change a value, update asOf at the top to today's date (YYYY-MM-DD), Commit changes. Cards and the reverse mortgage rate show the next time that calculator is opened. Everything under figures shows from the second time the app is opened. Each figure has a from date and switches over by itself on that day, so for a change that's coming, add a new from/value entry after the current one and leave the current one there. Rates are decimals (0.0175 is 1.75%), and null means no upper limit. Keep the quotes, commas and brackets exactly as they are. An app ignores any figure that looks wrong and keeps the last good one.",
   "reverseMortgage": {
     "heartlandRate": 8.25,
     "heartlandRateFrom": "29 September 2026",
@@ -240,6 +240,414 @@
         "ptValue": 0.00494,
         "isAmex": false,
         "note": "Westpac Hotpoints: spend like cash via Hotpoints Pay or redeem in Hotpoints store. 1 hotpoint = $0.00494. Tiered: 2 pts/$1 up to $15,000/month, 1 pt/$1 after."
+      }
+    ]
+  },
+  "figures": {
+    "taxBrackets": [
+      {
+        "from": "2025-04-01",
+        "value": [
+          {"upTo": 15600, "rate": 0.105},
+          {"upTo": 53500, "rate": 0.175},
+          {"upTo": 78100, "rate": 0.3},
+          {"upTo": 180000, "rate": 0.33},
+          {"upTo": null, "rate": 0.39}
+        ]
+      }
+    ],
+    "ietc": [{"from": "2024-07-31", "value": {"from": 24000, "to": 70000}}],
+    "acc.earnerLevyRate": [{"from": "2026-04-01", "value": 0.0175}, {"from": "2027-04-01", "value": 0.0183}],
+    "acc.maxEarnings": [{"from": "2026-04-01", "value": 156641}, {"from": "2027-04-01", "value": 160244}],
+    "acc.workingSaferRate": [{"from": "2026-04-01", "value": 0.0008}],
+    "acc.workLevyBands": [
+      {
+        "from": "2026-04-01",
+        "value": {"office": 0.2, "healthEd": 0.4, "retailHosp": 0.7, "lightTrade": 1.2, "construct": 2, "forestry": 4}
+      }
+    ],
+    "studentLoan.annualThreshold": [{"from": "2025-04-01", "value": 24128}],
+    "studentLoan.repaymentRate": [{"from": "2013-04-01", "value": 0.12}],
+    "studentLoan.overseasInterestRate": [{"from": "2026-04-01", "value": 0.056}],
+    "studentLoan.overseasMinRepayments": [
+      {
+        "from": "2014-04-01",
+        "value": [
+          {"upTo": 15000, "annual": 1000},
+          {"upTo": 30000, "annual": 2000},
+          {"upTo": 45000, "annual": 3000},
+          {"upTo": 60000, "annual": 4000},
+          {"upTo": null, "annual": 5000}
+        ]
+      }
+    ],
+    "kiwiSaver.govtContributionRate": [{"from": "2025-07-01", "value": 0.25}],
+    "kiwiSaver.govtContributionMax": [{"from": "2025-07-01", "value": 260.72}],
+    "kiwiSaver.govtContributionFullAt": [{"from": "2025-07-01", "value": 1042.86}],
+    "kiwiSaver.govtContributionIncomeCutoff": [{"from": "2025-07-01", "value": 180000}],
+    "kiwiSaver.defaultEmployeeRate": [{"from": "2026-04-01", "value": 0.035}, {"from": "2028-04-01", "value": 0.04}],
+    "kiwiSaver.minEmployerRate": [{"from": "2026-04-01", "value": 0.035}, {"from": "2028-04-01", "value": 0.04}],
+    "kiwiSaver.esctBrackets": [
+      {
+        "from": "2025-04-01",
+        "value": [
+          {"upTo": 18720, "rate": 0.105},
+          {"upTo": 64200, "rate": 0.175},
+          {"upTo": 93720, "rate": 0.3},
+          {"upTo": 216000, "rate": 0.33},
+          {"upTo": null, "rate": 0.39}
+        ]
+      }
+    ],
+    "nzSuper.grossWeekly": [{"from": "2026-04-01", "value": {"singleAlone": 647.37, "singleSharing": 595.57, "coupleEach": 492.14}}],
+    "nzSuper.netWeekly": [{"from": "2026-04-01", "value": {"singleAlone": 555.15, "singleSharing": 512.45, "coupleEach": 427.04}}],
+    "nzSuper.personalAllowanceInCareWeekly": [{"from": "2026-04-01", "value": 58.34}],
+    "nzSuper.clothingAllowanceInCareAnnual": [{"from": "2026-04-01", "value": 365.92}],
+    "rcs": [
+      {
+        "from": "2026-07-01",
+        "value": {
+          "assetThresholdSingleOrBothInCare": 300811,
+          "assetThresholdCoupleOneInCare": 164731,
+          "incomeExemptSingle": 1306,
+          "incomeExemptCoupleBoth": 2612,
+          "incomeExemptCoupleOne": 3918,
+          "giftingInPeriodPerYear": 8500,
+          "giftingInPeriodTotal": 42500,
+          "giftingPrePeriodPerYear": 27000
+        }
+      }
+    ],
+    "restHome.maxContributions": [
+      {
+        "from": "2026-07-01",
+        "value": [
+          {"label": "Auckland", "rate": 1634.43},
+          {"label": "Wellington City", "rate": 1597.05},
+          {"label": "Lower Hutt", "rate": 1572.83},
+          {"label": "Upper Hutt", "rate": 1540.63},
+          {"label": "Christchurch / Canterbury", "rate": 1556.8},
+          {"label": "Hamilton / Waikato", "rate": 1562.68},
+          {"label": "Tauranga / Bay of Plenty", "rate": 1570.31},
+          {"label": "Dunedin / Otago", "rate": 1540.63},
+          {"label": "Napier / Hawke's Bay", "rate": 1545.95},
+          {"label": "New Plymouth / Taranaki", "rate": 1545.95},
+          {"label": "Palmerston North / Manawatū", "rate": 1540.63},
+          {"label": "Nelson", "rate": 1578.64},
+          {"label": "Marlborough", "rate": 1540.63},
+          {"label": "Invercargill", "rate": 1518.65},
+          {"label": "Southland", "rate": 1557.29},
+          {"label": "Northland / Whangārei", "rate": 1551.55},
+          {"label": "Rotorua", "rate": 1551.55},
+          {"label": "Gisborne", "rate": 1521.8},
+          {"label": "Westland / West Coast", "rate": 1557.29},
+          {"label": "Other / Rural", "rate": 1562.61}
+        ]
+      }
+    ],
+    "familyBoost": [
+      {
+        "from": "2025-07-01",
+        "value": {
+          "eceRate": 0.4,
+          "maxPerQuarter": 1560,
+          "lowerThresholdQuarterly": 35000,
+          "upperThresholdQuarterly": 57286,
+          "taperRate": 0.07
+        }
+      }
+    ],
+    "paidParentalLeave": [{"from": "2026-07-01", "value": {"maxWeekly": 811.05, "minWeeklySelfEmp": 239.5}}],
+    "ruc": [
+      {
+        "from": "2024-04-01",
+        "value": {
+          "asAt": "December 2026",
+          "lightPer1000km": 76,
+          "phevPetrolPer1000km": 38,
+          "dieselMediumPer1000km": 82,
+          "dieselHeavyPer1000km": 167,
+          "dieselExtraHeavyPer1000km": 352,
+          "adminOnline": 12.44,
+          "adminAgent": 13.71
+        }
+      }
+    ],
+    "dti": [{"from": "2024-07-01", "value": {"ownerOccupierMultiple": 6, "investorMultiple": 7}}],
+    "fif": [{"from": "2000-04-01", "value": {"deMinimis": 50000, "fdrRate": 0.05}}],
+    "pir": [{"from": "2025-04-01", "value": {"incomeThresholdLow": 15600, "combinedLow": 53500, "combinedHigh": 78100}}],
+    "gst": [{"from": "2010-10-01", "value": {"rate": 0.15}}],
+    "products.sharesies": [
+      {
+        "from": "2026-12-17",
+        "value": {
+          "asAt": "December 2026",
+          "plans": [
+            {"id": "payg", "monthly": 0, "annually": 0, "oneOffCov": 0, "autoCov": 0},
+            {"id": "$3", "monthly": 36, "annually": 32.4, "oneOffCov": 500, "autoCov": 1000},
+            {"id": "$7", "monthly": 84, "annually": 75.6, "oneOffCov": 1000, "autoCov": 3000},
+            {"id": "$15", "monthly": 180, "annually": 162, "oneOffCov": 5000, "autoCov": 10000}
+          ],
+          "orderFee": 0.019,
+          "capNZ": 25,
+          "capUS": 5,
+          "capAU": 15,
+          "fxFee": 0.005
+        }
+      }
+    ],
+    "products.kernel": [
+      {
+        "from": "2026-12-17",
+        "value": {
+          "asAt": "December 2026",
+          "plans": [
+            {"id": "core", "monthly": 0, "annually": 0, "fxRate": 0.015},
+            {"id": "plus", "monthly": 60, "annually": 50, "fxRate": 0.006},
+            {"id": "premium", "monthly": 180, "annually": 150, "fxRate": 0.004}
+          ],
+          "shareCount": 4000
+        }
+      }
+    ],
+    "products.hatch": [
+      {
+        "from": "2026-12-17",
+        "value": {"asAt": "December 2026", "orderFeeUSD": 3, "includedShares": 300, "perExtraShareUSD": 0.01, "fxFee": 0.005}
+      }
+    ],
+    "products.fx": [{"from": "2026-12-17", "value": {"asAt": "mid-2026", "nzdPerUsd": 1.71, "nzdPerAud": 1.096}}],
+    "products.youOwn": [{"from": "2026-12-17", "value": {"asAt": "December 2026", "feeRate": 0.0625, "oneOffFee": 1100}}],
+    "products.lifetimeHome": [
+      {
+        "from": "2026-12-17",
+        "value": {"asAt": "December 2026", "incomeRate": 0.025, "feeRate": 0.0023, "equityRate": 0.035}
+      }
+    ],
+    "products.greenLoans": [
+      {
+        "from": "2026-12-17",
+        "value": {
+          "asAt": "December 2026",
+          "westpac": {"promoRate": 0, "promoYears": 5, "cap": 50000},
+          "anz": {"promoRate": 1, "promoYears": 3, "cap": 80000},
+          "asb": {"promoRate": 1, "promoYears": 3, "cap": 80000},
+          "bnz": {"promoRate": 1, "promoYears": 3, "cap": 80000},
+          "kiwibank": {"contrib": [[1, 800], [2, 400], [3, 400], [4, 400]]}
+        }
+      }
+    ],
+    "products.upgrades": [
+      {
+        "from": "2026-12-17",
+        "value": {
+          "asAt": "mid-2026",
+          "heatPump": {"cost": 4500, "saving": 500},
+          "insulation": {"cost": 4000, "saving": 350},
+          "doubleGlaze": {"cost": 15000, "saving": 400},
+          "solar": {"cost": 12000, "saving": 1200},
+          "battery": {"cost": 12000, "saving": 600},
+          "evCharger": {"cost": 2500, "saving": 300}
+        }
+      }
+    ],
+    "examples": [
+      {
+        "from": "2026-12-17",
+        "value": {
+          "asAt": "mid-2026",
+          "powerPerKwh": 0.32,
+          "petrolPerLitre": 2.8,
+          "dieselPerLitre": 2.1,
+          "tripFuelPerLitre": 2.6,
+          "evPerKwh": 0.28,
+          "careWeekly": 1300
+        }
+      }
+    ],
+    "stats.cpi": [
+      {
+        "from": "2026-04-20",
+        "value": {
+          "1960": 0.005,
+          "1961": 0.016,
+          "1962": 0.029,
+          "1963": 0.018,
+          "1964": 0.025,
+          "1965": 0.043,
+          "1966": 0.028,
+          "1967": 0.042,
+          "1968": 0.05,
+          "1969": 0.055,
+          "1970": 0.048,
+          "1971": 0.103,
+          "1972": 0.085,
+          "1973": 0.06,
+          "1974": 0.103,
+          "1975": 0.132,
+          "1976": 0.172,
+          "1977": 0.137,
+          "1978": 0.146,
+          "1979": 0.104,
+          "1980": 0.184,
+          "1981": 0.152,
+          "1982": 0.158,
+          "1983": 0.126,
+          "1984": 0.035,
+          "1985": 0.134,
+          "1986": 0.13,
+          "1987": 0.183,
+          "1988": 0.09,
+          "1989": 0.04,
+          "1990": 0.07,
+          "1991": 0.045,
+          "1992": 0.008,
+          "1993": 0.01,
+          "1994": 0.013,
+          "1995": 0.04,
+          "1996": 0.022,
+          "1997": 0.018,
+          "1998": 0.013,
+          "1999": -0.001,
+          "2000": 0.015,
+          "2001": 0.031,
+          "2002": 0.026,
+          "2003": 0.025,
+          "2004": 0.015,
+          "2005": 0.028,
+          "2006": 0.033,
+          "2007": 0.025,
+          "2008": 0.034,
+          "2009": 0.03,
+          "2010": 0.02,
+          "2011": 0.045,
+          "2012": 0.016,
+          "2013": 0.009,
+          "2014": 0.015,
+          "2015": 0.003,
+          "2016": 0.004,
+          "2017": 0.022,
+          "2018": 0.011,
+          "2019": 0.015,
+          "2020": 0.025,
+          "2021": 0.015,
+          "2022": 0.069,
+          "2023": 0.067,
+          "2024": 0.04,
+          "2025": 0.025,
+          "2026": 0.031
+        }
+      }
+    ],
+    "stats.cpiByCategory": [
+      {
+        "from": "2026-04-20",
+        "value": {
+          "quarter": "March 2026",
+          "headline": 3.1,
+          "rates": {
+            "rent": 1.2,
+            "electricity": 12.3,
+            "rates": 8.2,
+            "otherHouse": 3.7,
+            "groceries": 4.5,
+            "eatingOut": 2.8,
+            "petrol": 1.1,
+            "transport": 4.4,
+            "insurance": 1.6,
+            "recreation": 2.2,
+            "health": 4.1,
+            "comms": 4.6,
+            "contents": 0,
+            "clothing": 1.3,
+            "education": 4,
+            "alcTob": 2.3,
+            "otherGoods": 2.5
+          },
+          "newBuild": 1
+        }
+      }
+    ],
+    "stats.netWorth": [
+      {
+        "from": "2025-03-01",
+        "value": {
+          "year": "June 2024",
+          "size": {
+            "One person household": 334000,
+            "Two person household": 741000,
+            "Three person household": 558000,
+            "Four person household": 587000,
+            "Five or more person household": 334000
+          },
+          "composition": {
+            "Couple only": 932000,
+            "Couple with one dependent child": 491000,
+            "Couple with two or more dependent children": 636000,
+            "One parent with dependent child(ren)": 36000,
+            "One person household": 334000
+          },
+          "region": {
+            "Auckland": 444000,
+            "Wellington": 658000,
+            "The rest of the North Island": 517000,
+            "Canterbury": 581000,
+            "The rest of the South Island": 541000
+          },
+          "age": {
+            "15-24": 4000,
+            "25-34": 47000,
+            "35-44": 132000,
+            "45-54": 314000,
+            "55-64": 488000,
+            "65-74": 538000,
+            "75+": 590000
+          },
+          "ethnicity": {"European": 222000, "Māori": 52000, "Pacific": 26000, "Asian": 61000, "Other": 85000},
+          "ethnicityAge": {
+            "15-24": {"European": 5000, "Māori": 4000, "Pacific": 2000, "Asian": 2000, "Other": 3000},
+            "25-34": {"European": 69000, "Māori": 27000, "Pacific": 16000, "Asian": 31000, "Other": 19000},
+            "35-44": {"European": 230000, "Māori": 73000, "Pacific": 31000, "Asian": 70000, "Other": 51000},
+            "45-54": {"European": 406000, "Māori": 110000, "Pacific": 48000, "Asian": 181000, "Other": 207000},
+            "55-64": {"European": 586000, "Māori": 179000, "Pacific": 74000, "Asian": 381000, "Other": 548000},
+            "65+": {"European": 612000, "Māori": 240000, "Pacific": 117000, "Asian": 217000, "Other": 655000}
+          },
+          "quintiles": [52576, 307007, 780499, 1450999],
+          "medianHousehold": 529000
+        }
+      }
+    ],
+    "stats.budget": [
+      {
+        "from": "2026-05-28",
+        "value": {
+          "year": "2026/27",
+          "delivered": "28 May 2026",
+          "totalBn": 154.7,
+          "categoriesBn": {
+            "health": 34.2,
+            "welfare_total": 27,
+            "super": 26.5,
+            "education": 22.4,
+            "finance": 10.2,
+            "laworder": 7.6,
+            "coregovt": 6.6,
+            "transport": 5.1,
+            "defence": 3.83,
+            "economic": 3.45,
+            "other": 3.4,
+            "environment": 2.42,
+            "housing": 2
+          },
+          "welfareBn": {
+            "Jobseeker, Sole Parent & Supported Living": 10.52,
+            "Working for Families": 3.44,
+            "Accommodation Assistance": 2.32,
+            "Paid Parental Leave": 0.79,
+            "Winter Energy Payment": 0.6,
+            "Other Welfare": 9.33
+          }
+        }
       }
     ]
   }
