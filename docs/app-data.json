@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "asOf": "2026-10-18",
+  "asOf": "2026-12-17",
   "_howToEdit": "Edit on github.com: change a value, update asOf to today's date (YYYY-MM-DD), Commit changes. Apps pick it up the next time each calculator is opened. Keep the quotes, commas and brackets exactly as they are.",
   "reverseMortgage": {
     "heartlandRate": 8.25,
@@ -8,9 +8,10 @@
     "providerNote": "Heartland has agreed to merge with TSB; if the merger goes ahead, the combined bank will be called TSB Heartland Bank."
   },
   "creditCards": {
-    "detailsAsAt": "August 2026",
+    "detailsAsAt": "December 2026",
     "notes": [
-      "BNZ Advantage Platinum points were devalued about 26% in February 2026. Current redemption values are used."
+      "BNZ Points were devalued about 26% in February 2026. The current cash back value is used (200 points = $0.94).",
+      "The Amex Airpoints and Amex Airpoints Platinum cards are shown on their new terms, which start on 3 February 2027."
     ],
     "cards": [
       {
@@ -20,20 +21,20 @@
         "annualFee": 0,
         "rewardType": "airpoints",
         "earnModel": "fixed",
-        "spendPerDollar": 100,
+        "spendPerDollar": 120,
         "isAmex": true,
-        "note": null
+        "note": "Shown at the rate from 3 February 2027. Until then it earns 1 Airpoints Dollar per $100."
       },
       {
         "id": "amex_airpoints_platinum",
         "name": "Amex Airpoints Platinum",
         "issuer": "American Express",
-        "annualFee": 195,
+        "annualFee": 220,
         "rewardType": "airpoints",
         "earnModel": "fixed",
-        "spendPerDollar": 70,
+        "spendPerDollar": 90,
         "isAmex": true,
-        "note": null
+        "note": "Shown at the fee and rate from 3 February 2027. Until then it earns 1 Airpoints Dollar per $70, and the fee is $195 until your first renewal after that date."
       },
       {
         "id": "amex_gold",
@@ -194,9 +195,9 @@
         "annualFee": 90,
         "rewardType": "store",
         "earnModel": "fixed",
-        "spendPerDollar": 89.2,
+        "spendPerDollar": 127.4,
         "isAmex": false,
-        "note": "BNZ Points: redeem for cashback, flights, eGift cards or merchandise via BNZ Rewards portal. ⚠️ Points devalued ~26% from February 2026. Rate shown reflects current redemption value."
+        "note": "BNZ Points: redeem for cashback, flights, eGift cards or merchandise via BNZ Rewards portal. Points devalued ~26% from February 2026. Rate shown uses the current cash back value (200 points = $0.94)."
       },
       {
         "id": "westpac_hotpoints",
